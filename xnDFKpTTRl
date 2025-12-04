@@ -1,0 +1,27 @@
+import random
+
+# Generate a random list of numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in ascending order
+numbers.sort()
+
+# Print the sorted list
+print(numbers)
+
+# Calculate the average of the numbers
+average = sum(numbers) / len(numbers)
+print(f"Average: {average}")
+
+# Find the maximum and minimum values in the list
+maximum = max(numbers)
+minimum = min(numbers)
+print(f"Maximum: {maximum}")
+print(f"Minimum: {minimum}")
+
+# Check if a specific number is in the list
+number_to_check = random.choice(numbers)
+if number_to_check in numbers:
+    print(f"{number_to_check} is in the list")
+else:
+    print(f"{number_to_check} is not in the list")
